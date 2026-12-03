@@ -96,7 +96,6 @@ Màn hình hiển thị mã hóa đơn, ngày mua, khách hàng, số điện th
 Màn hình nhập kho
 <img width="1600" height="980" alt="06-nhap-kho" src="https://github.com/user-attachments/assets/b815e2fa-b083-4c45-8358-95fb40cfdca1" />
 
-Màn hình lập phiếu nhập cho điện thoại và phụ kiện. Người dùng chọn nhà cung cấp, người lập phiếu, mặt hàng, số lượng và đơn giá; bên dưới là lịch sử các phiếu nhập đã lập.
 5. Hướng dẫn cài đặt và chạy chương trình
 Yêu cầu
 1. Windows 10 hoặc Windows 11.
