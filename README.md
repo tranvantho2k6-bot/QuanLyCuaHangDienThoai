@@ -11,7 +11,9 @@ Trần Tuấn Kiệt	24810310435
 Xây dựng phần mềm quản lý cửa hàng điện thoại
 Giới thiệu tổng quan
 Đề tài xây dựng ứng dụng quản lý cửa hàng điện thoại bằng C# Windows Forms, sử dụng SQL Server để lưu trữ dữ liệu. Chương trình hỗ trợ quản lý điện thoại theo từng cấu hình, khách hàng, bán hàng, lịch sử mua hàng và các hoạt động nhập – xuất – tồn kho.
+
 Sơ đồ Luồng xử lý
+
 <img width="750" height="373" alt="image" src="https://github.com/user-attachments/assets/054082f9-eae7-456d-964c-bf79f0a8bd20" />
 
 Các phần chính của chương trình:
