@@ -1,0 +1,6 @@
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.DTO\bin\Debug\QuanLyDienThoai.DTO.dll
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.DTO\bin\Debug\QuanLyDienThoai.DTO.pdb
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.DTO\obj\Debug\QuanLyDienThoai.DTO.csproj.AssemblyReference.cache
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.DTO\obj\Debug\QuanLyDienThoai.DTO.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.DTO\obj\Debug\QuanLyDienThoai.DTO.dll
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.DTO\obj\Debug\QuanLyDienThoai.DTO.pdb

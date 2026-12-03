@@ -1,0 +1,33 @@
+digraph ERD_QuanLyCuaHangDienThoai {
+    graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.45", ranksep="0.8", splines=ortho, fontname="Arial", label="MÔ HÌNH QUAN HỆ CƠ SỞ DỮ LIỆU – QUẢN LÝ CỬA HÀNG ĐIỆN THOẠI", labelloc=t, fontsize=20];
+    node [shape=plain, fontname="Arial", fontsize=10];
+    edge [fontname="Arial", fontsize=9, color="#514080", arrowsize=0.75];
+
+    KhachHang [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>KHACHHANG</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> MaKhachHang</TD></TR><TR><TD ALIGN="LEFT">HoTen</TD></TR><TR><TD ALIGN="LEFT">SoDienThoai, DiaChi</TD></TR></TABLE> >];
+    HoaDon [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>HOADON</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> MaHoaDon</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> MaKhachHang</TD></TR><TR><TD ALIGN="LEFT">NgayLap, TongTien</TD></TR></TABLE> >];
+    ChiTietHoaDon [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>CHITIETHOADON</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK, FK</B> MaHoaDon</TD></TR><TR><TD ALIGN="LEFT"><B>PK, FK</B> MaDienThoai</TD></TR><TR><TD ALIGN="LEFT">SoLuong, DonGia, ThanhTien</TD></TR></TABLE> >];
+    DienThoai [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>DIENTHOAI</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> MaDienThoai</TD></TR><TR><TD ALIGN="LEFT">TenDienThoai, Hang</TD></TR><TR><TD ALIGN="LEFT">MauSac, RAM, BoNhoTrong</TD></TR><TR><TD ALIGN="LEFT">GiaNhap, GiaBan</TD></TR><TR><TD ALIGN="LEFT">SoLuong, TonToiThieu</TD></TR><TR><TD ALIGN="LEFT">BaoHanhThang, DuongDanAnh</TD></TR></TABLE> >];
+    NhaCungCap [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>NHACUNGCAP</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> MaNCC</TD></TR><TR><TD ALIGN="LEFT">TenNCC</TD></TR><TR><TD ALIGN="LEFT">SDT, Email</TD></TR><TR><TD ALIGN="LEFT">DiaChi, TrangThai</TD></TR></TABLE> >];
+    TaiKhoan [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>TAIKHOAN</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> TenDangNhap</TD></TR><TR><TD ALIGN="LEFT">MatKhauHash, Salt</TD></TR><TR><TD ALIGN="LEFT">HoTen, VaiTro</TD></TR><TR><TD ALIGN="LEFT">TrangThai, NgayTao</TD></TR></TABLE> >];
+    PhieuNhap [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>PHIEUNHAP</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> MaPN</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> MaNCC</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> TenDangNhap</TD></TR><TR><TD ALIGN="LEFT">NgayNhap, TongTien, GhiChu</TD></TR></TABLE> >];
+    ChiTietPhieuNhap [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>CHITIETPHIEUNHAP</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> MaCTPN</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> MaPN</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> MaDienThoai (nullable)</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> MaVT (nullable)</TD></TR><TR><TD ALIGN="LEFT">SoLuong, DonGiaNhap</TD></TR></TABLE> >];
+    PhieuXuat [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>PHIEUXUAT</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> MaPX</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> TenDangNhap</TD></TR><TR><TD ALIGN="LEFT">NgayXuat, NguoiNhan</TD></TR><TR><TD ALIGN="LEFT">LyDo, GhiChu</TD></TR></TABLE> >];
+    ChiTietPhieuXuat [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>CHITIETPHIEUXUAT</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> MaCTPX</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> MaPX</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> MaDienThoai (nullable)</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> MaVT (nullable)</TD></TR><TR><TD ALIGN="LEFT">SoLuong, DonGiaXuat</TD></TR></TABLE> >];
+    VatTu [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6"><TR><TD BGCOLOR="#59418B"><FONT COLOR="white"><B>VATTU</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> MaVT</TD></TR><TR><TD ALIGN="LEFT">TenVT, DonViTinh</TD></TR><TR><TD ALIGN="LEFT">DonGiaNhap, TonToiThieu</TD></TR><TR><TD ALIGN="LEFT">SoLuongDau, TrangThai</TD></TR></TABLE> >];
+    TonKho [shape=note, style="filled", fillcolor="#F4F0FA", color="#8879AA", label="TONKHO (VIEW)\nTonKho = SoLuongDau + TongNhap - TongXuat\nTong hop ca dien thoai va phu kien\nDien thoai: SoLuong la ton hien tai"];
+
+    KhachHang -> HoaDon [label="1 : N"];
+    HoaDon -> ChiTietHoaDon [label="1 : N"];
+    DienThoai -> ChiTietHoaDon [label="1 : N"];
+    NhaCungCap -> PhieuNhap [label="1 : N"];
+    TaiKhoan -> PhieuNhap [label="1 : N"];
+    TaiKhoan -> PhieuXuat [label="1 : N"];
+    PhieuNhap -> ChiTietPhieuNhap [label="1 : N"];
+    DienThoai -> ChiTietPhieuNhap [label="1 : N"];
+    VatTu -> ChiTietPhieuNhap [label="1 : N"];
+    PhieuXuat -> ChiTietPhieuXuat [label="1 : N"];
+    DienThoai -> ChiTietPhieuXuat [label="1 : N"];
+    VatTu -> ChiTietPhieuXuat [label="1 : N"];
+    ChiTietPhieuNhap -> TonKho [style=dashed, label="tổng nhập"];
+    ChiTietPhieuXuat -> TonKho [style=dashed, label="tổng xuất"];
+}

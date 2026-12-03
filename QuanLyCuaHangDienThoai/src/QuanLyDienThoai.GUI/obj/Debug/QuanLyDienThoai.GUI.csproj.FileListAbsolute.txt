@@ -1,0 +1,14 @@
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\bin\Debug\QuanLyDienThoai.GUI.exe.config
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\bin\Debug\QuanLyDienThoai.GUI.exe
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\bin\Debug\QuanLyDienThoai.GUI.pdb
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\bin\Debug\QuanLyDienThoai.BLL.dll
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\bin\Debug\QuanLyDienThoai.DAL.dll
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\bin\Debug\QuanLyDienThoai.DTO.dll
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\bin\Debug\QuanLyDienThoai.DTO.pdb
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\bin\Debug\QuanLyDienThoai.DAL.pdb
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\bin\Debug\QuanLyDienThoai.BLL.pdb
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\obj\Debug\QuanLyDienThoai.GUI.csproj.AssemblyReference.cache
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\obj\Debug\QuanLyDienThoai.GUI.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\obj\Debug\QuanLyDi.D78AA498.Up2Date
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\obj\Debug\QuanLyDienThoai.GUI.exe
+C:\Users\LOQ\Downloads\QuanLyCuaHangDienThoai_NET48_KhoHang_LichSuMua\src\QuanLyDienThoai.GUI\obj\Debug\QuanLyDienThoai.GUI.pdb
