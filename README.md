@@ -151,3 +151,23 @@ Trong quá trình thực hiện, nhóm vận dụng kiến thức C#, Windows Fo
 Sinh viên thực hiện:
 - Trần Văn Thọ – 24810310451
 - Trần Tuấn Kiệt – 24810310435
+
+# Phân công công việc
+Đề tài: **Xây dựng phần mềm quản lý cửa hàng điện thoại**
+| Thành viên | Mã sinh viên | Phần phụ trách chính |
+| Trần Văn Thọ | 24810310451 | DTO và GUI |
+| Trần Tuấn Kiệt | 24810310435 | BLL và DAL |
+## Trần Văn Thọ – DTO và GUI
+- Xây dựng các lớp dữ liệu DTO dùng để truyền thông tin giữa các tầng.
+- Xây dựng giao diện Windows Forms và xử lý thao tác người dùng.
+- Tích hợp các màn hình quản lý điện thoại, khách hàng, bán hàng và kho với các tầng nghiệp vụ.
+## Trần Tuấn Kiệt – BLL và DAL
+- Xây dựng lớp BLL để kiểm tra dữ liệu và xử lý quy tắc nghiệp vụ.
+- Xây dựng lớp DAL để kết nối SQL Server và thực hiện truy vấn dữ liệu.
+- Xử lý giao dịch bán hàng, nhập kho, xuất kho và cập nhật tồn kho bằng transaction khi cần.
+## Công việc chung
+- Thống nhất thiết kế cơ sở dữ liệu, khóa chính, khóa ngoại và sơ đồ ERD.
+- Tích hợp bốn project DTO, DAL, BLL, GUI.
+- Kiểm tra chương trình, sửa lỗi và hoàn thiện README trước khi nộp.
+
+
