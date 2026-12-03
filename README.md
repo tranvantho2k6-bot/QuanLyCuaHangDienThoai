@@ -78,20 +78,16 @@ Quy tắc cáp sạc tặng kèm
 - Không cho xuất cáp thủ công nếu việc xuất làm số cáp còn lại thấp hơn số điện thoại còn trong kho.
 4. Hình ảnh giao diện
 Màn hình quản lý điện thoại
-<img width="1600" height="980" alt="01-quan-ly-dien-thoai" src="https://github.com/user-attachments/assets/5873f904-7311-47bd-92ba-e08beb88b216" />
-
 Màn hình cho phép nhập thông tin điện thoại, chọn màu sắc, RAM, bộ nhớ trong, giá nhập, giá bán, số lượng tồn, tồn tối thiểu, bảo hành và ảnh sản phẩm. Danh sách bên dưới hiển thị các phiên bản điện thoại hiện có.
 Màn hình quản lý khách hàng
-<img width="1600" height="980" alt="02-quan-ly-khach-hang" src="https://github.com/user-attachments/assets/cb4db6d6-23a9-4444-b4ec-c1a52db5afa6" />
-
+<img width="1600" height="980" alt="01-quan-ly-dien-thoai" src="https://github.com/user-attachments/assets/5873f904-7311-47bd-92ba-e08beb88b216" />
 Màn hình dùng để thêm, sửa, xóa và tìm kiếm thông tin khách hàng.
+<img width="1600" height="980" alt="02-quan-ly-khach-hang" src="https://github.com/user-attachments/assets/cb4db6d6-23a9-4444-b4ec-c1a52db5afa6" />
 Màn hình bán hàng
 <img width="1600" height="980" alt="03-ban-hang" src="https://github.com/user-attachments/assets/de0e6150-2bbb-425b-94e6-f22501f50d03" />
-
 Người bán chọn khách hàng, có thể lọc điện thoại theo màu sắc, RAM hoặc bộ nhớ trong. Danh sách sản phẩm chỉ lấy các phiên bản đang còn hàng. Các sản phẩm đã chọn được đưa vào giỏ hàng trước khi tạo hóa đơn.
 Màn hình kho hàng
 <img width="1600" height="980" alt="04-kho-hang" src="https://github.com/user-attachments/assets/6076dc25-5c9f-4e4e-a41d-11a3a867cb86" />
-
 Màn hình hiển thị chung điện thoại và phụ kiện. Có thể lọc theo loại hàng và theo dõi số lượng tồn, tồn tối thiểu, tổng nhập, tổng xuất và tình trạng hàng. Phần thông tin phía trên hiển thị số lượng điện thoại, phụ kiện và cảnh báo cáp sạc.
 Màn hình lịch sử mua hàng
 <img width="1600" height="980" alt="05-lich-su-mua-hang" src="https://github.com/user-attachments/assets/ac1fc8b2-e12f-47de-9cc9-68606f552505" />
@@ -101,8 +97,6 @@ Màn hình nhập kho
 <img width="1600" height="980" alt="06-nhap-kho" src="https://github.com/user-attachments/assets/b815e2fa-b083-4c45-8358-95fb40cfdca1" />
 
 Màn hình lập phiếu nhập cho điện thoại và phụ kiện. Người dùng chọn nhà cung cấp, người lập phiếu, mặt hàng, số lượng và đơn giá; bên dưới là lịch sử các phiếu nhập đã lập.
-Ghi chú về hình ảnh: Các ảnh trong thư mục Screenshots là ảnh xem trước được dựng theo bố cục điều khiển, nhãn và chức năng có trong MainForm.cs, kết hợp dữ liệu mẫu trong file SQL. Đây không phải ảnh chụp trực tiếp từ lúc chạy ứng dụng. Khi chạy chương trình trên Windows, có thể thay các ảnh xem trước bằng ảnh chụp màn hình thực tế.
-
 5. Hướng dẫn cài đặt và chạy chương trình
 Yêu cầu
 1. Windows 10 hoặc Windows 11.
